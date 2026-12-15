@@ -3,7 +3,7 @@
 
 package:
   name: r-pins
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2fc42ea78b59b40f41f2689563e9bcdc11f5009b88095cdda5af3cb55931a6a3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
